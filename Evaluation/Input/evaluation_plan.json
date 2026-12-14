@@ -14,15 +14,15 @@
             "GOFMergedPlotsPredictedVsObserved": [
                 {
                     "Type": "X",
-                    "Dimension": "Concentration (mass)",
-                    "Unit": "µg/l",
+                    "Dimension": "Concentration (molar)",
+                    "Unit": "µmol/l",
                     "GridLines": false,
                     "Scaling": "Log"
                 },
                 {
                     "Type": "Y",
-                    "Dimension": "Concentration (mass)",
-                    "Unit": "µg/l",
+                    "Dimension": "Concentration (molar)",
+                    "Unit": "µmol/l",
                     "GridLines": false,
                     "Scaling": "Log"
                 }
@@ -53,8 +53,8 @@
                 },
                 {
                     "Type": "Y",
-                    "Dimension": "Concentration (mass)",
-                    "Unit": "µg/l",
+                    "Dimension": "Concentration (molar)",
+                    "Unit": "µmol/l",
                     "GridLines": false,
                     "Scaling": "Log"
                 }
@@ -122,83 +122,83 @@
         "AllPlots": [
             {
                 "Project": "Morphine",
-                "Simulation": "Lötsch2002_IV_1mg_M6G",
-                "SectionReference": "ct-profiles"
-            },
-            {
-                "Project": "Morphine",
-                "Simulation": "Lötsch2002_IV_5.64mg",
-                "SectionReference": "ct-profiles"
-            },
-            {
-                "Project": "Morphine",
-                "Simulation": "Westerling1995_IV_7.59mg",
-                "SectionReference": "ct-profiles"
-            },
-            {
-                "Project": "Morphine",
-                "Simulation": "Hoskin1989_IV_3.76mg",
-                "SectionReference": "ct-profiles"
-            },
-            {
-                "Project": "Morphine",
-                "Simulation": "Lötsch1998_IVdosageA_0.015+0.0288mg/kg_M6G",
-                "SectionReference": "ct-profiles"
-            },
-            {
-                "Project": "Morphine",
-                "Simulation": "Lötsch1998_IVdosageB_0.029+0.056mg/kg_M6G",
-                "SectionReference": "ct-profiles"
-            },
-            {
-                "Project": "Morphine",
-                "Simulation": "Lötsch1998_IVdosageC_0.044+0.088mg/kg_M6G",
-                "SectionReference": "ct-profiles"
-            },
-            {
-                "Project": "Morphine",
-                "Simulation": "Lötsch1998_IVdosageD_0.124+0.177mg/kg",
-                "SectionReference": "ct-profiles"
-            },
-            {
-                "Project": "Morphine",
-                "Simulation": "Lötsch1998_IVdosageE_A+D_M6G",
-                "SectionReference": "ct-profiles"
-            },
-            {
-                "Project": "Morphine",
                 "Simulation": "Dershwitz2000_IV_6.62mg",
-                "SectionReference": "ct-profiles"
-            },
-            {
-                "Project": "Morphine",
-                "Simulation": "Stuart-Harris2000_IV_7.52mg",
-                "SectionReference": "ct-profiles"
-            },
-            {
-                "Project": "Morphine",
-                "Simulation": "Sawe1985_IV_3.55mg",
-                "SectionReference": "ct-profiles"
-            },
-            {
-                "Project": "Morphine",
-                "Simulation": "Crews2001_IV_7.52mg",
-                "SectionReference": "ct-profiles"
+                "SectionReference": "ct-profiles-model-building"
             },
             {
                 "Project": "Morphine",
                 "Simulation": "Baillie1989_IV_7.52mg",
-                "SectionReference": "ct-profiles"
+                "SectionReference": "ct-profiles-model-building"
+            },
+            {
+                "Project": "Morphine",
+                "Simulation": "Hoskin1989_IV_3.76mg",
+                "SectionReference": "ct-profiles-model-building"
+            },
+            {
+                "Project": "Morphine",
+                "Simulation": "Sawe1985_IV_3.04mg",
+                "SectionReference": "ct-profiles-model-building"
+            },
+            {
+                "Project": "Morphine",
+                "Simulation": "Crews2001_IV_7.52mg",
+                "SectionReference": "ct-profiles-model-building"
+            },
+            {
+                "Project": "Morphine",
+                "Simulation": "Lötsch2002_IV_5.64mg",
+                "SectionReference": "ct-profiles-model-building"
+            },
+            {
+                "Project": "Morphine",
+                "Simulation": "Lötsch2002_IV_1mg_M6G",
+                "SectionReference": "ct-profiles-model-building"
+            },
+            {
+                "Project": "Morphine",
+                "Simulation": "Westerling1995_IV_7.59mg",
+                "SectionReference": "ct-profiles-model-verification"
+            },
+            {
+                "Project": "Morphine",
+                "Simulation": "Lötsch1998_IVdosageA_0.015+0.0288mg/kg_M6G",
+                "SectionReference": "ct-profiles-model-verification"
+            },
+            {
+                "Project": "Morphine",
+                "Simulation": "Lötsch1998_IVdosageB_0.029+0.056mg/kg_M6G",
+                "SectionReference": "ct-profiles-model-verification"
+            },
+            {
+                "Project": "Morphine",
+                "Simulation": "Lötsch1998_IVdosageC_0.044+0.088mg/kg_M6G",
+                "SectionReference": "ct-profiles-model-verification"
+            },
+            {
+                "Project": "Morphine",
+                "Simulation": "Lötsch1998_IVdosageD_0.106+0.152mg/kg",
+                "SectionReference": "ct-profiles-model-verification"
+            },
+            {
+                "Project": "Morphine",
+                "Simulation": "Lötsch1998_IVdosageE_A+D_M6G",
+                "SectionReference": "ct-profiles-model-verification"
+            },
+            {
+                "Project": "Morphine",
+                "Simulation": "Stuart-Harris2000_IV_7.52mg",
+                "SectionReference": "ct-profiles-model-verification"
             },
             {
                 "Project": "Morphine",
                 "Simulation": "Osborne1990_IV_3.76mg",
-                "SectionReference": "ct-profiles"
+                "SectionReference": "ct-profiles-model-verification"
             },
             {
                 "Project": "Morphine",
                 "Simulation": "Ferslew2015_IV_3.76mg",
-                "SectionReference": "ct-profiles"
+                "SectionReference": "ct-profiles-model-verification"
             }
         ],
         "GOFMergedPlots": [
@@ -221,7 +221,7 @@
                         "OutputMappings": [
                             {
                                 "Project": "Morphine",
-                                "Simulation": "Sawe1985_IV_3.55mg",
+                                "Simulation": "Sawe1985_IV_3.04mg",
                                 "Output": "Organism|PeripheralVenousBlood|Morphine|Plasma (Peripheral Venous Blood)",
                                 "ObservedData": "Sawe1985_Morphine",
                                 "Color": "#1F77B4"
@@ -250,7 +250,7 @@
                             {
                                 "Project": "Morphine",
                                 "Simulation": "Dershwitz2000_IV_6.62mg",
-                                "Output": "Organism|PeripheralVenousBlood|Morphine|Plasma (Peripheral Venous Blood)",
+                                "Output": "Organism|ArterialBlood|Plasma|Morphine|Concentration in container",
                                 "ObservedData": "Dershwitz2000_Morphine",
                                 "Color": "#FFBB78"
                             },
@@ -260,6 +260,13 @@
                                 "Output": "Organism|PeripheralVenousBlood|Morphine|Plasma (Peripheral Venous Blood)",
                                 "ObservedData": "Baillie1989_Morphine",
                                 "Color": "#C49C94"
+                            },
+                            {
+                                "Project": "Morphine",
+                                "Simulation": "Lötsch2002_IV_5.64mg",
+                                "Output": "Organism|PeripheralVenousBlood|Morphine|Plasma (Peripheral Venous Blood)",
+                                "ObservedData": "Lötsch2002_Morphine",
+                                "Color": "#2CA02C"
                             }
                         ]
                     },
@@ -269,13 +276,6 @@
                         "OutputMappings": [
                             {
                                 "Project": "Morphine",
-                                "Simulation": "Lötsch2002_IV_5.64mg",
-                                "Output": "Organism|PeripheralVenousBlood|Morphine|Plasma (Peripheral Venous Blood)",
-                                "ObservedData": "Lötsch2002_Morphine",
-                                "Color": "#2CA02C"
-                            },
-                            {
-                                "Project": "Morphine",
                                 "Simulation": "Westerling1995_IV_7.59mg",
                                 "Output": "Organism|PeripheralVenousBlood|Morphine|Plasma (Peripheral Venous Blood)",
                                 "ObservedData": "Westerling1995_Morphine",
@@ -283,7 +283,7 @@
                             },
                             {
                                 "Project": "Morphine",
-                                "Simulation": "Lötsch1998_IVdosageD_0.124+0.177mg/kg",
+                                "Simulation": "Lötsch1998_IVdosageD_0.106+0.152mg/kg",
                                 "Output": "Organism|PeripheralVenousBlood|Morphine|Plasma (Peripheral Venous Blood)",
                                 "ObservedData": "Lötsch1998_D_Morphine",
                                 "Color": "#BCBD22"
@@ -343,6 +343,13 @@
                                 "Output": "Organism|PeripheralVenousBlood|Morphine-6G|Plasma (Peripheral Venous Blood)",
                                 "ObservedData": "Crews2001_M6G",
                                 "Color": "#FF7F0E"
+                            },
+                            {
+                                "Project": "Morphine",
+                                "Simulation": "Lötsch2002_IV_1mg_M6G",
+                                "Output": "Organism|PeripheralVenousBlood|Morphine-6G|Plasma (Peripheral Venous Blood)",
+                                "ObservedData": "Lötsch2002_M6G",
+                                "Color": "#2CA02C"
                             }
                         ]
                     },
@@ -350,13 +357,6 @@
                         "Caption": "Morphine-6G (model verification)",
                         "Symbol": "Triangle",
                         "OutputMappings": [
-                            {
-                                "Project": "Morphine",
-                                "Simulation": "Lötsch2002_IV_1mg_M6G",
-                                "Output": "Organism|PeripheralVenousBlood|Morphine-6G|Plasma (Peripheral Venous Blood)",
-                                "ObservedData": "Lötsch2002_M6G",
-                                "Color": "#2CA02C"
-                            },
                             {
                                 "Project": "Morphine",
                                 "Simulation": "Lötsch1998_IVdosageA_0.015+0.0288mg/kg_M6G",
@@ -380,7 +380,7 @@
                             },
                             {
                                 "Project": "Morphine",
-                                "Simulation": "Lötsch1998_IVdosageD_0.124+0.177mg/kg",
+                                "Simulation": "Lötsch1998_IVdosageD_0.106+0.152mg/kg",
                                 "Output": "Organism|PeripheralVenousBlood|Morphine-6G|Plasma (Peripheral Venous Blood)",
                                 "ObservedData": "Lötsch1998_D_M6G",
                                 "Color": "#BCBD22"
@@ -436,7 +436,7 @@
                         "OutputMappings": [
                             {
                                 "Project": "Morphine",
-                                "Simulation": "Sawe1985_IV_3.55mg",
+                                "Simulation": "Sawe1985_IV_3.04mg",
                                 "Output": "Organism|PeripheralVenousBlood|Morphine-3G|Plasma (Peripheral Venous Blood)",
                                 "ObservedData": "Sawe1985_M3G",
                                 "Color": "#1F77B4"
@@ -474,6 +474,13 @@
                                 "Output": "Organism|PeripheralVenousBlood|Morphine-3G|Plasma (Peripheral Venous Blood)",
                                 "ObservedData": "Stuart-Harris2000_M3G",
                                 "Color": "#AEC7E8"
+                            },
+                            {
+                                "Project": "Morphine",
+                                "Simulation": "Westerling1995_IV_7.59mg",
+                                "Output": "Organism|PeripheralVenousBlood|Morphine-3G|Plasma (Peripheral Venous Blood)",
+                                "ObservedData": "Westerling1995_M3G",
+                                "Color": "#D62728"
                             }
                         ]
                     }
@@ -513,6 +520,7 @@
         {
             "Reference": "methods",
             "Title": "Methods",
+            "Content": "Content/Section2_Methods.md",
             "Sections": [
                 {
                     "Reference": "modeling-strategy",
@@ -549,14 +557,26 @@
                 {
                     "Reference": "ct-profiles",
                     "Title": "Concentration-Time Profiles",
-                    "Content": "Content/Concentration_time_profiles.md"
+                    "Content": "Content/Concentration_time_profiles.md",
+                    "Sections": [
+                        {
+                            "Reference": "ct-profiles-model-building",
+                            "Title": "Model Building",
+                            "Content": "Content/Concentration_time_profiles_building.md"
+                        },
+                        {
+                            "Reference": "ct-profiles-model-verification",
+                            "Title": "Model Verification",
+                            "Content": "Content/Concentration_time_profiles_verification.md"
+                        }
+                    ]
                 }
             ]
         },
         {
             "Reference": "conclusion",
             "Title": "Conclusion",
-            "Content": "Content/Conclusion.md"
+            "Content": "Content/Section4_Conclusion.md"
         },
         {
             "Reference": "main-references",

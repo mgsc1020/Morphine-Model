@@ -1,0 +1,4 @@
+The herein presented PBPK model adequately describes the pharmacokinetics of morphine, morphine-6-glucuronide (M6G), and morphine-3-glucuronide (M3G) following intravenous administration in healthy adults and in one study in elderly cancer patients ([Säwe 1985](#main-references)).
+
+In particular, it quantitatively describes the plasma concentration-time profiles of morphine and its two glucuronide metabolites across a range of intravenous bolus and infusion doses, capturing hepatic glucuronidation via UGT2B7, minor CYP3A4 metabolism, and renal elimination including active tubular secretion of M6G. Thus, the model is fit for purpose to simulate morphine, M6G, and M3G plasma concentrations in adults following intravenous bolus and short-infusion administration of morphine or M6G within the evaluated dose range, and may serve as a basis for further extension, e.g. to additional populations or routes of administration.
+
