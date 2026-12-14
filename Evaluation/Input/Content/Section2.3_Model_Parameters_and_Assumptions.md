@@ -1,8 +1,8 @@
-### 2.3.1 Absorption <a id="model-parameters-and-assumptions-absorption"></a>
+### Absorption <a id="model-parameters-and-assumptions-absorption"></a>
 
 All clinical studies included in this model were administered intravenously as a bolus or short infusion, directly into the venous blood compartment. No absorption process is included in the model structure.
 
-### 2.3.2 Distribution <a id="model-parameters-and-assumptions-distribution"></a>
+### Distribution <a id="model-parameters-and-assumptions-distribution"></a>
 
 Morphine, M6G, and M3G were parameterized with albumin as plasma protein binding partner, using the fraction unbound values described in [Section 2.2](#methods-data).
 
@@ -10,7 +10,7 @@ The organ-plasma partition coefficient and cellular permeability calculation met
 
 M3G was parameterized as an ampholyte (zwitterion) with an acidic pK<sub>a</sub> (glucuronic acid carboxyl group) and a basic pK<sub>a</sub> (tertiary amine) (see [Section 2.2](#methods-data)). M6G, which has the same functional groups, was kept as a monoprotic base as implemented in model 2b ([Morphine-M6G-Model repository](#main-references)), because its organ permeability and tubular secretion were fitted with this parameterization.
 
-### 2.3.3 Metabolism and Elimination <a id="model-parameters-and-assumptions-metabolism-and-elimination"></a>
+### Metabolism and Elimination <a id="model-parameters-and-assumptions-metabolism-and-elimination"></a>
 
 Morphine is eliminated by two parallel first-order UGT2B7 pathways, forming M6G and M3G, respectively, and by a minor first-order CYP3A4 pathway. M6G is formed exclusively by UGT2B7, whereas M3G is also formed by several UGT1A isoforms ([Stone 2003](#main-references)). As UGT2B7 is considered the major enzyme for both pathways, M3G formation was lumped into the UGT2B7 pathway, as in previous morphine PBPK models ([Emoto 2018](#main-references), [Sjöstedt 2021](#main-references), [Coates 2024](#main-references)). N-demethylation of morphine to normorphine is mediated mainly by CYP3A4 and CYP2C8 ([Projean 2003a](#main-references)); both contributions were lumped into the CYP3A4 pathway. Additionally, passive renal clearance of morphine by glomerular filtration was implemented and the GFR fraction was set to 1; no active tubular secretion or reabsorption was assumed. M6G and M3G are eliminated renally by glomerular filtration and M6G additionally undergoes active first-order tubular secretion, while no active tubular secretion is assumed for M3G.
 
@@ -20,7 +20,7 @@ Approximately 90% of a morphine dose is metabolized, while 10% is excreted uncha
 
 The minor CYP3A4 clearance was manually optimized and fixed to achieve the relevant fm target of 0.05 (see [Section 3.1](#final-input-parameters)).
 
-### 2.3.4 Automated Parameter Identification <a id="model-parameters-and-assumptions-parameter-identification"></a>
+### Automated Parameter Identification <a id="model-parameters-and-assumptions-parameter-identification"></a>
 
 The intrinsic clearances of morphine via UGT2B7 (→ M6G) and UGT2B7 (→ M3G) were identified simultaneously against the morphine plasma concentration-time profiles of the model-building data ([Section 2.2.2](#clinical-data)). Because plasma concentrations alone do not inform how morphine clearance is split between the metabolic pathways, the simulated fm via each pathway was fitted simultaneously against the fm targets described above. In the final model, approximately 67% of the dose is metabolized to M3G, 21% to M6G, and 7% via CYP3A4, while approximately 5% is excreted unchanged by glomerular filtration.
 

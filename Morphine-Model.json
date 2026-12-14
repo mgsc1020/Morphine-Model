@@ -568,7 +568,7 @@
               "ValueOrigin": {
                 "Source": "ParameterIdentification",
                 "Method": "ParameterIdentification",
-                "Description": "Value updated from 'Parameter Identification 2' on 2026-12-10 14:47"
+                "Description": "Value updated from 'Parameter Identification 2' on 2026-12-10 14:47; fixed manually to achieve the fm target of 0.05"
               }
             },
             {

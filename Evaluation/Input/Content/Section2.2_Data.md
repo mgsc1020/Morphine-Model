@@ -1,4 +1,4 @@
-### 2.2.1 In vitro / physico-chemical Data <a id="invitro-and-physico-chemical-data"></a>
+### In vitro / physico-chemical Data <a id="invitro-and-physico-chemical-data"></a>
 
 A literature search was performed to collect available information on the physicochemical properties of morphine, morphine-6-glucuronide (M6G), and morphine-3-glucuronide (M3G). The information used in the model is summarized in the tables below.
 
@@ -33,11 +33,11 @@ A literature search was performed to collect available information on the physic
 | Solubility (pH 7) | g/l    | 9.06      | [HMDB 2007](#main-references)                         | Aqueous solubility (predicted, ALOGPS)          |
 | fu              | %        | 85        | [Milne 1992](#main-references)             | Fraction unbound in plasma                      |
 
-### 2.2.2 Clinical Data  <a id="clinical-data"></a>
+### Clinical Data  <a id="clinical-data"></a>
 
 A literature search was performed to collect available clinical data on morphine, M6G, and M3G plasma concentrations in healthy adults after intravenous administration of morphine or M6G. In total, eleven clinical studies were identified, six of which were used for model building. The morphine and M6G plasma concentrations of [Lötsch 2002](#main-references) had been used to develop model 2b of Schaefer et al. ([Morphine-M6G-Model repository](#main-references)), from which the organ permeabilities of morphine and M6G and the M6G tubular secretion were adopted (see [Section 2.3](#model-parameters-and-assumptions)). The morphine plasma concentrations of [Dershwitz 2000](#main-references), [Baillie 1989](#main-references), and [Hoskin 1989](#main-references) were used to identify the metabolic clearances of morphine. Of the six M3G plasma concentration datasets identified, two ([Säwe 1985](#main-references), [Crews 2001](#main-references)) were used to select the M3G distribution calculation methods. The remaining five studies, including the four other M3G datasets ([Westerling 1995](#main-references), [Osborne 1990](#main-references), [Ferslew 2015](#main-references), [Stuart-Harris 2000](#main-references)), were used for model verification. Although the Säwe et al. study was conducted in cancer patients rather than healthy volunteers, it was retained for model building because morphine and M3G pharmacokinetics observed in this population were in overall agreement with those observed in healthy volunteers.
 
-#### 2.2.2.1 Model Building <a id="model-building"></a>
+#### Model Building <a id="model-building"></a>
 
 The following studies were used for model building (training data):
 
@@ -51,7 +51,7 @@ The following studies were used for model building (training data):
 | [Lötsch 2002](#main-references) | Healthy volunteers, intravenous bolus of 5.64 mg morphine and intravenous bolus of 1 mg M6G; morphine and M6G plasma concentrations (development of model 2b of Schaefer et al.: organ permeabilities of morphine and M6G, M6G tubular secretion) |
 
 
-#### 2.2.2.2 Model Verification <a id="model-verification"></a>
+#### Model Verification <a id="model-verification"></a>
 
 The following studies were used for model verification:
 

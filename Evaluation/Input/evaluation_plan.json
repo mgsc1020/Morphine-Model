@@ -123,82 +123,82 @@
             {
                 "Project": "Morphine",
                 "Simulation": "Dershwitz2000_IV_6.62mg",
-                "SectionReference": "ct-profiles-model-building"
+                "SectionReference": "ct-building"
             },
             {
                 "Project": "Morphine",
                 "Simulation": "Baillie1989_IV_7.52mg",
-                "SectionReference": "ct-profiles-model-building"
+                "SectionReference": "ct-building"
             },
             {
                 "Project": "Morphine",
                 "Simulation": "Hoskin1989_IV_3.76mg",
-                "SectionReference": "ct-profiles-model-building"
+                "SectionReference": "ct-building"
             },
             {
                 "Project": "Morphine",
                 "Simulation": "Sawe1985_IV_3.04mg",
-                "SectionReference": "ct-profiles-model-building"
+                "SectionReference": "ct-building"
             },
             {
                 "Project": "Morphine",
                 "Simulation": "Crews2001_IV_7.52mg",
-                "SectionReference": "ct-profiles-model-building"
+                "SectionReference": "ct-building"
             },
             {
                 "Project": "Morphine",
                 "Simulation": "Lötsch2002_IV_5.64mg",
-                "SectionReference": "ct-profiles-model-building"
+                "SectionReference": "ct-building"
             },
             {
                 "Project": "Morphine",
                 "Simulation": "Lötsch2002_IV_1mg_M6G",
-                "SectionReference": "ct-profiles-model-building"
+                "SectionReference": "ct-building"
             },
             {
                 "Project": "Morphine",
                 "Simulation": "Westerling1995_IV_7.59mg",
-                "SectionReference": "ct-profiles-model-verification"
+                "SectionReference": "ct-verification"
             },
             {
                 "Project": "Morphine",
                 "Simulation": "Lötsch1998_IVdosageA_0.015+0.0288mg/kg_M6G",
-                "SectionReference": "ct-profiles-model-verification"
+                "SectionReference": "ct-verification"
             },
             {
                 "Project": "Morphine",
                 "Simulation": "Lötsch1998_IVdosageB_0.029+0.056mg/kg_M6G",
-                "SectionReference": "ct-profiles-model-verification"
+                "SectionReference": "ct-verification"
             },
             {
                 "Project": "Morphine",
                 "Simulation": "Lötsch1998_IVdosageC_0.044+0.088mg/kg_M6G",
-                "SectionReference": "ct-profiles-model-verification"
+                "SectionReference": "ct-verification"
             },
             {
                 "Project": "Morphine",
                 "Simulation": "Lötsch1998_IVdosageD_0.106+0.152mg/kg",
-                "SectionReference": "ct-profiles-model-verification"
+                "SectionReference": "ct-verification"
             },
             {
                 "Project": "Morphine",
                 "Simulation": "Lötsch1998_IVdosageE_A+D_M6G",
-                "SectionReference": "ct-profiles-model-verification"
+                "SectionReference": "ct-verification"
             },
             {
                 "Project": "Morphine",
                 "Simulation": "Stuart-Harris2000_IV_7.52mg",
-                "SectionReference": "ct-profiles-model-verification"
+                "SectionReference": "ct-verification"
             },
             {
                 "Project": "Morphine",
                 "Simulation": "Osborne1990_IV_3.76mg",
-                "SectionReference": "ct-profiles-model-verification"
+                "SectionReference": "ct-verification"
             },
             {
                 "Project": "Morphine",
                 "Simulation": "Ferslew2015_IV_3.76mg",
-                "SectionReference": "ct-profiles-model-verification"
+                "SectionReference": "ct-verification"
             }
         ],
         "GOFMergedPlots": [
@@ -560,12 +560,12 @@
                     "Content": "Content/Concentration_time_profiles.md",
                     "Sections": [
                         {
-                            "Reference": "ct-profiles-model-building",
+                            "Reference": "ct-building",
                             "Title": "Model Building",
                             "Content": "Content/Concentration_time_profiles_building.md"
                         },
                         {
-                            "Reference": "ct-profiles-model-verification",
+                            "Reference": "ct-verification",
                             "Title": "Model Verification",
                             "Content": "Content/Concentration_time_profiles_verification.md"
                         }
