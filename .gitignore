@@ -2,19 +2,11 @@
 .Rhistory
 .RData
 
-# Internal QC
-QC/
-
 # Local rendering environment and outputs
 renv/
 renv.lock
 .Rprofile
 render.R
-*.zip
 Evaluation/re_input/
 Evaluation/re_output/
 Evaluation/report/
-
-# Local model copies
-Morphine-Model - Copy.json
-Morphine-M6G-Model_Cleaned_Fitted.json
