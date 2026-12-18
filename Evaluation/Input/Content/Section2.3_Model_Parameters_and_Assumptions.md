@@ -22,7 +22,7 @@ The minor CYP3A4 clearance was manually optimized and fixed to achieve the relev
 
 ### Automated Parameter Identification <a id="model-parameters-and-assumptions-parameter-identification"></a>
 
-The intrinsic clearances of morphine via UGT2B7 (→ M6G) and UGT2B7 (→ M3G) were identified simultaneously against the morphine plasma concentration-time profiles of the model-building data ([Section 2.2.2](#clinical-data)). Because plasma concentrations alone do not inform how morphine clearance is split between the metabolic pathways, the simulated fm via each pathway was fitted simultaneously against the fm targets described above. In the final model, approximately 67% of the dose is metabolized to M3G, 21% to M6G, and 7% via CYP3A4, while approximately 5% is excreted unchanged by glomerular filtration.
+The intrinsic clearances of morphine via UGT2B7 (→ M6G) and UGT2B7 (→ M3G) were identified simultaneously against the morphine plasma concentration-time profiles of the model-building data ([Section 2.2.2](#clinical-data)). Because plasma concentrations alone do not inform how morphine clearance is split between the metabolic pathways, the simulated fm via each pathway was fitted simultaneously against the fm targets described above.
 
 The specific organ permeabilities of morphine and M6G and the M6G tubular secretion were taken from model 2b ([Morphine-M6G-Model repository](#main-references)), in which they were fitted to the data of Lötsch et al. ([Lötsch 2002](#main-references)).
 
